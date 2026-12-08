@@ -572,6 +572,8 @@ p{ max-width:68ch; }
 .site-footer li{ margin-bottom:11px; }
 .site-footer a{ color:rgba(250,246,238,.88); text-decoration:none; font-size:15px; overflow-wrap:anywhere; }
 .site-footer a:hover{ color:var(--cream); }
+.site-footer .footer-credit{ max-width:none; margin:16px 0 0; text-align:center; font-size:13px; color:rgba(250,246,238,.78); }
+.site-footer .footer-credit a{ font-size:inherit; text-decoration:underline; text-underline-offset:2px; }
 .site-footer .wordmark .top,
 .site-footer .wordmark .bottom{ color:var(--cream); }
 .site-footer .wordmark .rule-mark{ background:var(--cream); }
